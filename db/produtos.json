@@ -1,0 +1,20 @@
+[
+    {
+        "codigo": 1,
+        "nome": "celular",
+        "quantidade": 50,
+        "valor": 2000
+    },
+    {
+        "codigo": 2,
+        "nome": "notebook",
+        "quantidade": 100,
+        "valor": 4000
+    },
+    {
+        "codigo": 3,
+        "nome": "Camisas",
+        "quantidade": 30,
+        "valor": 40
+    }
+]
